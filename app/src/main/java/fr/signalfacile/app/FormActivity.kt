@@ -2,6 +2,9 @@ package fr.signalfacile.app
 
 import android.app.Activity
 import android.content.ActivityNotFoundException
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
@@ -18,6 +21,7 @@ class FormActivity : AppCompatActivity() {
 
     private val photos = mutableListOf<Uri>()
     private lateinit var category: Category
+    private lateinit var draftKey: String
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -25,17 +29,32 @@ class FormActivity : AppCompatActivity() {
 
         val id = intent.getStringExtra("category_id") ?: return finish()
         category = Categories.byId(id)
+        draftKey = "draft_" + category.id
 
-        findViewById<TextView>(R.id.formTitle).text = category.emoji + "  " + category.title
+        findViewById<TextView>(R.id.formTitle).text = category.emoji + "  " + title(category)
 
-        // Adresse enregistrée la fois précédente
         val prefs = getSharedPreferences("signalfacile", MODE_PRIVATE)
-        findViewById<EditText>(R.id.recipientInput)
-            .setText(prefs.getString("recipient", ""))
+        findViewById<EditText>(R.id.recipientInput).setText(prefs.getString("recipient", ""))
+
+        // Brouillon repris automatiquement
+        val draft = prefs.getString(draftKey, "")
+        if (!draft.isNullOrEmpty()) {
+            findViewById<EditText>(R.id.explanationInput).setText(draft)
+            findViewById<TextView>(R.id.draftNotice).text = getString(R.string.draft_found)
+        }
 
         findViewById<MaterialButton>(R.id.addPhotoButton).setOnClickListener { pickPhotos() }
         findViewById<MaterialButton>(R.id.sendButton).setOnClickListener { send() }
+        findViewById<MaterialButton>(R.id.copyButton).setOnClickListener { copyToClipboard() }
         findViewById<MaterialButton>(R.id.backButton).setOnClickListener { finish() }
+    }
+
+    /** Le texte est conservé dès que l'écran est quitté, même par erreur. */
+    override fun onPause() {
+        super.onPause()
+        val text = findViewById<EditText>(R.id.explanationInput).text.toString()
+        getSharedPreferences("signalfacile", MODE_PRIVATE).edit()
+            .putString(draftKey, text).apply()
     }
 
     private fun pickPhotos() {
@@ -47,7 +66,7 @@ class FormActivity : AppCompatActivity() {
         try {
             startActivityForResult(intent, 42)
         } catch (e: ActivityNotFoundException) {
-            Toast.makeText(this, "Impossible d'ouvrir la galerie de photos", Toast.LENGTH_LONG).show()
+            Toast.makeText(this, getString(R.string.no_gallery), Toast.LENGTH_LONG).show()
         }
     }
 
@@ -62,46 +81,69 @@ class FormActivity : AppCompatActivity() {
             data.data?.let { photos.add(it) }
         }
         findViewById<TextView>(R.id.photoCount).text = when (photos.size) {
-            0 -> "Aucune photo ajoutée"
-            1 -> "✓ 1 photo ajoutée"
-            else -> "✓ " + photos.size + " photos ajoutées"
+            0 -> getString(R.string.no_photo)
+            1 -> getString(R.string.photo_one)
+            else -> getString(R.string.photo_many, photos.size)
         }
     }
 
-    private fun send() {
+    private fun buildReport(): String {
+        val explanation = findViewById<EditText>(R.id.explanationInput).text.toString().trim()
+        val date = SimpleDateFormat("dd/MM/yyyy HH:mm", Locale.getDefault()).format(Date())
+        val links = category.actions.mapIndexedNotNull { i, a ->
+            if (a.type == ActionType.URL) "- " + actionLabel(category, i) + " : " + a.data else null
+        }.joinToString("\n")
+        val phones = category.actions.mapIndexedNotNull { i, a ->
+            if (a.type == ActionType.TEL) "- " + actionLabel(category, i) + " : " + a.data else null
+        }.joinToString("\n")
+
+        return StringBuilder()
+            .append(getString(R.string.report_header)).append("\n")
+            .append("=======================================\n\n")
+            .append(getString(R.string.report_type)).append(" : ").append(title(category)).append("\n")
+            .append(getString(R.string.report_date)).append(" : ").append(date).append("\n")
+            .append(getString(R.string.report_photos)).append(" : ").append(photos.size).append("\n\n")
+            .append(getString(R.string.report_expl)).append(" :\n").append(explanation).append("\n\n")
+            .append(if (links.isEmpty()) "" else getString(R.string.report_where) + " :\n" + links + "\n\n")
+            .append(if (phones.isEmpty()) "" else getString(R.string.report_who) + " :\n" + phones + "\n\n")
+            .append(getString(R.string.report_next)).append(" :\n").append(afterwards(category)).append("\n\n")
+            .append(getString(R.string.disclaimer))
+            .toString()
+    }
+
+    private fun checkFields(): Boolean {
         val recipient = findViewById<EditText>(R.id.recipientInput).text.toString().trim()
         val explanation = findViewById<EditText>(R.id.explanationInput).text.toString().trim()
-
-        if (recipient.isEmpty()) {
-            Toast.makeText(this, "Indiquez une adresse e-mail de destination", Toast.LENGTH_LONG).show()
-            return
-        }
         if (explanation.isEmpty()) {
-            Toast.makeText(this, "Expliquez en quelques mots ce qui s'est passé", Toast.LENGTH_LONG).show()
+            Toast.makeText(this, getString(R.string.need_text), Toast.LENGTH_LONG).show()
+            return false
+        }
+        if (recipient.isEmpty()) {
+            Toast.makeText(this, getString(R.string.need_email), Toast.LENGTH_LONG).show()
+            return false
+        }
+        getSharedPreferences("signalfacile", MODE_PRIVATE).edit()
+            .putString("recipient", recipient).apply()
+        return true
+    }
+
+    /** Solution de secours quand aucune application e-mail n'est installée. */
+    private fun copyToClipboard() {
+        val explanation = findViewById<EditText>(R.id.explanationInput).text.toString().trim()
+        if (explanation.isEmpty()) {
+            Toast.makeText(this, getString(R.string.need_text), Toast.LENGTH_LONG).show()
             return
         }
+        val clipboard = getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+        clipboard.setPrimaryClip(ClipData.newPlainText("Signalement", buildReport()))
+        Toast.makeText(this, getString(R.string.copied), Toast.LENGTH_LONG).show()
+    }
 
-        // On mémorise l'adresse pour la prochaine fois
-        getSharedPreferences("signalfacile", MODE_PRIVATE)
-            .edit().putString("recipient", recipient).apply()
+    private fun send() {
+        if (!checkFields()) return
 
-        val date = SimpleDateFormat("dd/MM/yyyy 'à' HH:mm", Locale.FRANCE).format(Date())
-        val officialLinks = category.actions
-            .filter { it.type == ActionType.URL }
-            .joinToString("\n") { "- " + it.label + " : " + it.data }
-
-        val body = StringBuilder()
-            .append("SIGNALEMENT PRÉPARÉ AVEC SIGNAL FACILE\n")
-            .append("=======================================\n\n")
-            .append("Type : ").append(category.title).append("\n")
-            .append("Date : ").append(date).append("\n")
-            .append("Photos jointes : ").append(photos.size).append("\n\n")
-            .append("EXPLICATION :\n").append(explanation).append("\n\n")
-            .append("OÙ FAIRE LE SIGNALEMENT OFFICIEL :\n")
-            .append(officialLinks).append("\n\n")
-            .append("Ce dossier contient tout le nécessaire (explication + photos) ")
-            .append("pour remplir le formulaire officiel en quelques minutes.")
-            .toString()
+        val recipient = findViewById<EditText>(R.id.recipientInput).text.toString().trim()
+        val date = SimpleDateFormat("dd/MM/yyyy", Locale.getDefault()).format(Date())
 
         val intent = if (photos.isEmpty()) {
             Intent(Intent.ACTION_SENDTO).apply {
@@ -116,13 +158,15 @@ class FormActivity : AppCompatActivity() {
                 addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
             }
         }
-        intent.putExtra(Intent.EXTRA_SUBJECT, "Signalement : " + category.title + " (" + date + ")")
-        intent.putExtra(Intent.EXTRA_TEXT, body)
+        intent.putExtra(Intent.EXTRA_SUBJECT, getString(R.string.report_subject) + " : " + title(category) + " (" + date + ")")
+        intent.putExtra(Intent.EXTRA_TEXT, buildReport())
 
         try {
-            startActivity(Intent.createChooser(intent, "Envoyer le signalement avec…"))
+            startActivity(Intent.createChooser(intent, getString(R.string.chooser)))
+            // Le brouillon a servi, on le retire
+            getSharedPreferences("signalfacile", MODE_PRIVATE).edit().remove(draftKey).apply()
         } catch (e: ActivityNotFoundException) {
-            Toast.makeText(this, "Aucune application e-mail trouvée sur ce téléphone", Toast.LENGTH_LONG).show()
+            Toast.makeText(this, getString(R.string.no_mail_app), Toast.LENGTH_LONG).show()
         }
     }
 }

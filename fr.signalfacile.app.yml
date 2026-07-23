@@ -1,14 +1,14 @@
 Categories:
   - System
 License: MIT
-AuthorName: janintibo-art
-SourceCode: https://github.com/janintibo-art/SignalFacile
-IssueTracker: https://github.com/janintibo-art/SignalFacile/issues
+AuthorName: TON_PSEUDO
+SourceCode: https://github.com/TON_PSEUDO/SignalFacile
+IssueTracker: https://github.com/TON_PSEUDO/SignalFacile/issues
 
 AutoName: Signal Facile
 
 RepoType: git
-Repo: https://github.com/janintibo-art/SignalFacile.git
+Repo: https://github.com/TON_PSEUDO/SignalFacile.git
 
 Builds:
   - versionName: '1.0'
@@ -18,7 +18,21 @@ Builds:
     gradle:
       - yes
 
+  - versionName: '1.1'
+    versionCode: 2
+    commit: v1.1
+    subdir: app
+    gradle:
+      - yes
+
+  - versionName: '1.2'
+    versionCode: 3
+    commit: v1.2
+    subdir: app
+    gradle:
+      - yes
+
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: '1.0'
-CurrentVersionCode: 1
+CurrentVersion: '1.2'
+CurrentVersionCode: 3

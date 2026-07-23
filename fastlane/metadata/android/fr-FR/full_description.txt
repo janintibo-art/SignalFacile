@@ -1,9 +1,15 @@
 Signal Facile aide les personnes peu à l'aise avec le numérique à signaler ce qu'elles subissent, au bon endroit, sans se perdre dans des sites administratifs compliqués.
 
-L'application couvre huit situations : SMS frauduleux, e-mails de hameçonnage, appels indésirables, escroqueries et courriers frauduleux, sites illégaux, litiges avec une entreprise, harcèlement, et violences conjugales ou familiales.
+L'application est disponible en français, anglais, arabe et espagnol, et se change en un appui depuis l'accueil.
 
-Pour chaque situation, l'application explique en gros caractères et en mots simples ce qu'il faut faire, puis propose de gros boutons qui mènent directement au service officiel concerné : le 33 700, Signal Spam, PHAROS, SignalConso, Bloctel, le 3018, le 3919 ou le dépôt de plainte en ligne.
+Elle couvre dix-huit situations, classées en quatre groupes : le danger (violences conjugales, maltraitance d'une personne âgée ou handicapée, harcèlement, enfant en danger), les arnaques (SMS et e-mails frauduleux, appels indésirables, escroqueries, paiements frauduleux, usurpation d'identité, virus et rançongiciels), et la vie à la rue (hébergement d'urgence, lieux gratuits pour manger et se laver, adresse administrative, accès aux soins sans argent), et les autres démarches (contenus illégaux, litiges avec une entreprise, aide aux victimes).
 
-Un formulaire guidé permet aussi de préparer un dossier complet : une explication avec ses propres mots, des photos comme preuve, puis l'envoi par e-mail à soi-même ou à un proche de confiance qui pourra finaliser la démarche officielle.
+Pour chaque situation, l'application explique en gros caractères et en mots simples ce qu'il faut faire, affiche les numéros utiles en clair pour qu'ils restent lisibles sans connexion internet, puis propose de gros boutons menant au service officiel concerné : 115, 33 700, Soliguide, Signal Spam, PHAROS, SignalConso, Bloctel, Perceval, 17Cyber, 3919, 3018, 3977, 119, 116 006 ou le dépôt de plainte en ligne.
 
-L'application ne collecte aucune donnée, ne contient aucune publicité et fonctionne sans compte.
+Une section « Et après ? » explique ce qui se passe une fois le signalement fait.
+
+Un formulaire guidé permet de préparer un dossier complet : une explication avec ses propres mots, des photos comme preuve, puis l'envoi par e-mail à soi-même ou à un proche de confiance, ou une simple copie du dossier à coller ailleurs. Le texte en cours est conservé automatiquement.
+
+Sur les sujets sensibles, un bouton ferme l'application immédiatement, et un bouton « Effacer mes données » supprime à tout moment l'adresse enregistrée et les brouillons.
+
+Signal Facile n'est pas un service officiel de l'État : l'application oriente vers les services publics compétents. Elle ne collecte aucune donnée, ne contient aucune publicité, ne demande aucun compte et fonctionne sans aucune autorisation Android.

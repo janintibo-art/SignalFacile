@@ -31,10 +31,18 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
-            android:text="1. Expliquez ce qui s'est passé, avec vos mots :"
+            android:text="@string/form_step1"
             android:textColor="@color/text_main"
             android:textSize="20sp"
             android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/draftNotice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/accent"
+            android:textSize="16sp" />
 
         <EditText
             android:id="@+id/explanationInput"
@@ -43,7 +51,7 @@
             android:layout_marginTop="8dp"
             android:background="@color/card"
             android:gravity="top"
-            android:hint="Par exemple : J'ai reçu un courrier qui me demande de payer 250 euros…"
+            android:hint="@string/form_hint"
             android:inputType="textMultiLine|textCapSentences"
             android:minLines="6"
             android:padding="16dp"
@@ -53,7 +61,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
-            android:text="2. Ajoutez des photos comme preuve (courrier, écran…) :"
+            android:text="@string/form_step2"
             android:textColor="@color/text_main"
             android:textSize="20sp"
             android:textStyle="bold" />
@@ -64,7 +72,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:minHeight="64dp"
-            android:text="📷  Ajouter des photos"
+            android:text="@string/add_photo"
             android:textAllCaps="false"
             android:textSize="20sp" />
 
@@ -73,7 +81,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
-            android:text="Aucune photo ajoutée"
+            android:text="@string/no_photo"
             android:textColor="@color/text_soft"
             android:textSize="17sp" />
 
@@ -81,7 +89,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
-            android:text="3. À qui envoyer le dossier ? (votre e-mail, ou celui d'un proche qui vous aide)"
+            android:text="@string/form_step3"
             android:textColor="@color/text_main"
             android:textSize="20sp"
             android:textStyle="bold" />
@@ -92,7 +100,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:background="@color/card"
-            android:hint="exemple@mail.fr"
+            android:hint="@string/form_email_hint"
             android:inputType="textEmailAddress"
             android:padding="16dp"
             android:textSize="20sp" />
@@ -104,15 +112,34 @@
             android:layout_marginTop="28dp"
             android:backgroundTint="@color/accent"
             android:minHeight="72dp"
-            android:text="✉️  Envoyer mon signalement"
+            android:text="@string/send"
             android:textAllCaps="false"
             android:textSize="22sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/copyButton"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:minHeight="64dp"
+            android:text="@string/copy"
+            android:textAllCaps="false"
+            android:textSize="20sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/copy_help"
+            android:textColor="@color/text_soft"
+            android:textSize="16sp" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:text="Le dossier complet (explication + photos + lien du service officiel) part par e-mail. Il ne reste plus qu'à le recopier sur le site officiel, ou à demander à un proche de le faire."
+            android:text="@string/send_help"
             android:textColor="@color/text_soft"
             android:textSize="16sp" />
     </LinearLayout>
