@@ -1,0 +1,24 @@
+Categories:
+  - System
+License: MIT
+AuthorName: TON_PSEUDO
+SourceCode: https://github.com/TON_PSEUDO/SignalFacile
+IssueTracker: https://github.com/TON_PSEUDO/SignalFacile/issues
+
+AutoName: Signal Facile
+
+RepoType: git
+Repo: https://github.com/TON_PSEUDO/SignalFacile.git
+
+Builds:
+  - versionName: '1.0'
+    versionCode: 1
+    commit: v1.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '1.0'
+CurrentVersionCode: 1

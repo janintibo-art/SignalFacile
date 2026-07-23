@@ -1,0 +1,9 @@
+Signal Facile aide les personnes peu à l'aise avec le numérique à signaler ce qu'elles subissent, au bon endroit, sans se perdre dans des sites administratifs compliqués.
+
+L'application couvre huit situations : SMS frauduleux, e-mails de hameçonnage, appels indésirables, escroqueries et courriers frauduleux, sites illégaux, litiges avec une entreprise, harcèlement, et violences conjugales ou familiales.
+
+Pour chaque situation, l'application explique en gros caractères et en mots simples ce qu'il faut faire, puis propose de gros boutons qui mènent directement au service officiel concerné : le 33 700, Signal Spam, PHAROS, SignalConso, Bloctel, le 3018, le 3919 ou le dépôt de plainte en ligne.
+
+Un formulaire guidé permet aussi de préparer un dossier complet : une explication avec ses propres mots, des photos comme preuve, puis l'envoi par e-mail à soi-même ou à un proche de confiance qui pourra finaliser la démarche officielle.
+
+L'application ne collecte aucune donnée, ne contient aucune publicité et fonctionne sans compte.
