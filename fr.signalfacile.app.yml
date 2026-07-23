@@ -1,14 +1,14 @@
 Categories:
   - System
 License: MIT
-AuthorName: TON_PSEUDO
-SourceCode: https://github.com/TON_PSEUDO/SignalFacile
-IssueTracker: https://github.com/TON_PSEUDO/SignalFacile/issues
+AuthorName: janintibo-art
+SourceCode: https://github.com/janintibo-art/SignalFacile
+IssueTracker: https://github.com/janintibo-art/SignalFacile/issues
 
 AutoName: Signal Facile
 
 RepoType: git
-Repo: https://github.com/TON_PSEUDO/SignalFacile.git
+Repo: https://github.com/janintibo-art/SignalFacile.git
 
 Builds:
   - versionName: '1.0'
