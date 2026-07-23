@@ -25,8 +25,9 @@ class DetailActivity : AppCompatActivity() {
 
         val actionsContainer = findViewById<LinearLayout>(R.id.actionsContainer)
 
-        // Formulaire guidé (sauf pour les SMS, où le transfert au 33 700 suffit)
-        if (category.id != "sms") {
+        // Formulaire guidé — désactivé pour les SMS (le 33 700 suffit) et pour les
+        // violences conjugales (un e-mail laissé sur le téléphone peut mettre en danger)
+        if (category.id != "sms" && category.id != "violences") {
             val formButton = MaterialButton(this).apply {
                 text = "📝  Préparer mon signalement"
                 textSize = 20f

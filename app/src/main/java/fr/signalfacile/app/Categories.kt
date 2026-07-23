@@ -92,6 +92,49 @@ object Categories {
             )
         ),
         Category(
+            id = "violences",
+            emoji = "💜",
+            title = "Violences conjugales ou familiales",
+            subtitle = "Vous n'êtes pas seul·e. Aide gratuite et anonyme.",
+            explanation = "Vous subissez des violences de la part de votre conjoint ou d'un proche ? " +
+                "Coups, menaces, insultes, contrôle de votre argent ou de vos sorties : " +
+                "tout cela est interdit par la loi, et de l'aide existe.\n\n" +
+                "• Le 3919 : appel gratuit, anonyme, qui n'apparaît pas sur les factures " +
+                "de téléphone. Des personnes formées vous écoutent et vous conseillent, " +
+                "sans jamais rien faire sans votre accord.\n\n" +
+                "• Le tchat officiel : discuter par écrit avec des policiers et gendarmes, " +
+                "24h/24, sans donner votre nom.\n\n" +
+                "• En danger immédiat : appelez le 17. Si vous ne pouvez pas parler, " +
+                "envoyez un SMS au 114.\n\n" +
+                "Conseil de sécurité : pensez à effacer l'historique de vos appels " +
+                "et de votre navigation si votre téléphone peut être surveillé.",
+            actions = listOf(
+                Action("Appeler le 3919 (gratuit, anonyme)", ActionType.TEL, "3919"),
+                Action("Tchat discret avec des policiers", ActionType.URL, "https://www.service-public.fr/cmi"),
+                Action("Danger immédiat : appeler le 17", ActionType.TEL, "17"),
+                Action("SMS discret au 114 (si vous ne pouvez pas parler)", ActionType.SMS, "114")
+            )
+        ),
+        Category(
+            id = "harcelement",
+            emoji = "🛑",
+            title = "Harcèlement",
+            subtitle = "Sur internet, à l'école, au travail…",
+            explanation = "Vous êtes harcelé·e, ou un de vos proches l'est ? Messages répétés, " +
+                "menaces, moqueries, photos partagées sans accord : le harcèlement est " +
+                "puni par la loi.\n\n" +
+                "1. Ne répondez pas aux messages, mais ne les effacez pas : " +
+                "faites des captures d'écran, ce sont des preuves.\n" +
+                "2. Sur internet ou les réseaux sociaux : appelez le 3018, " +
+                "gratuit et confidentiel. Ils peuvent faire supprimer les contenus.\n" +
+                "3. À l'école ou au collège : appelez le 3018 également.\n" +
+                "4. Vous pouvez déposer plainte en ligne, sans vous déplacer.",
+            actions = listOf(
+                Action("Appeler le 3018 (gratuit, confidentiel)", ActionType.TEL, "3018"),
+                Action("Déposer plainte en ligne", ActionType.URL, "https://www.masecurite.interieur.gouv.fr")
+            )
+        ),
+        Category(
             id = "conso",
             emoji = "🛒",
             title = "Problème avec une entreprise",
