@@ -24,6 +24,24 @@ class DetailActivity : AppCompatActivity() {
         findViewById<TextView>(R.id.detailExplanation).text = category.explanation
 
         val actionsContainer = findViewById<LinearLayout>(R.id.actionsContainer)
+
+        // Formulaire guidé (sauf pour les SMS, où le transfert au 33 700 suffit)
+        if (category.id != "sms") {
+            val formButton = MaterialButton(this).apply {
+                text = "📝  Préparer mon signalement"
+                textSize = 20f
+                isAllCaps = false
+                minHeight = (72 * resources.displayMetrics.density).toInt()
+                setBackgroundColor(getColor(R.color.accent))
+                setOnClickListener {
+                    val i = Intent(this@DetailActivity, FormActivity::class.java)
+                    i.putExtra("category_id", category.id)
+                    startActivity(i)
+                }
+            }
+            actionsContainer.addView(formButton)
+        }
+
         category.actions.forEachIndexed { index, action ->
             val button = MaterialButton(this).apply {
                 text = action.label
