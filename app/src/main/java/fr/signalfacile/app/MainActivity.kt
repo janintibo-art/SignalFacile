@@ -2,6 +2,8 @@ package fr.signalfacile.app
 
 import android.app.AlertDialog
 import android.content.Intent
+import android.app.ActivityManager
+import android.graphics.BitmapFactory
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.widget.LinearLayout
@@ -14,6 +16,8 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Disguise.protect(this)
+        hideNameInRecents()
         setContentView(R.layout.activity_main)
 
         val container = findViewById<LinearLayout>(R.id.categoryContainer)
@@ -41,7 +45,23 @@ class MainActivity : AppCompatActivity() {
         findViewById<MaterialButton>(R.id.languageButton).setOnClickListener {
             startActivity(Intent(this, LanguageActivity::class.java))
         }
+        findViewById<MaterialButton>(R.id.disguiseButton).setOnClickListener {
+            startActivity(Intent(this, DisguiseActivity::class.java))
+        }
         findViewById<MaterialButton>(R.id.eraseButton).setOnClickListener { confirmErase() }
+    }
+
+    /** En mode discrétion, la liste des applications récentes affiche « Calculatrice ». */
+    private fun hideNameInRecents() {
+        if (!Disguise.isOn(this)) return
+        try {
+            val icon = BitmapFactory.decodeResource(resources, R.drawable.ic_calc_recents)
+            setTaskDescription(
+                ActivityManager.TaskDescription(getString(R.string.calc_label), icon)
+            )
+        } catch (e: Exception) {
+            setTaskDescription(ActivityManager.TaskDescription(getString(R.string.calc_label)))
+        }
     }
 
     private fun confirmErase() {

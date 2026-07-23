@@ -20,6 +20,7 @@ class LanguageActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Disguise.protect(this)
         setContentView(R.layout.activity_language)
 
         val container = findViewById<LinearLayout>(R.id.languageContainer)

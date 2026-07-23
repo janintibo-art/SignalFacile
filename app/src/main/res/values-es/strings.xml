@@ -193,4 +193,18 @@
     <string name="a_police_3">Denuncia a la IGGN (gendarmería)</string>
     <string name="a_police_4">Presentar denuncia</string>
     <string name="a_police_5">Llamar al 116 006 (ayuda a víctimas)</string>
+    <string name="calc_label">Calculadora</string>
+    <string name="disguise_button">🔒  Discreción y seguridad</string>
+    <string name="disguise_title">Discreción y seguridad</string>
+    <string name="disguise_intro">Si alguien vigila su teléfono, la sola presencia de esta aplicación puede ponerle en peligro.\n\nEl modo discreción la convierte en calculadora: el icono, el nombre y la pantalla de inicio pasan a ser los de una calculadora real, que funciona con normalidad.\n\nPara volver a la aplicación, abra la calculadora, escriba su código y pulse la tecla =.\n\nLas capturas de pantalla ya están bloqueadas y el contenido no aparece en las aplicaciones recientes.</string>
+    <string name="disguise_warn_title">LO QUE ESTE MODO NO OCULTA</string>
+    <string name="disguise_warn">Tenga cuidado: el disfraz no es total. La aplicación sigue siendo visible en los ajustes del teléfono, en la lista de aplicaciones instaladas, en el uso de batería y almacenamiento, y en la lista de aplicaciones de su cuenta de Google.\n\nPiense también en su historial de navegación, sus descargas y sus correos.\n\nSi está en peligro, el 3919 sigue siendo lo más seguro: gratuito, anónimo e invisible en las facturas.</string>
+    <string name="disguise_code_label">Elija un código, de 4 a 8 cifras</string>
+    <string name="disguise_code_hint">Por ejemplo 2504</string>
+    <string name="disguise_enable">Convertir en calculadora</string>
+    <string name="disguise_disable">Volver a la aplicación normal</string>
+    <string name="disguise_active">Modo discreción activado.\n\nEn la pantalla de inicio, la aplicación se llama ahora Calculadora.\n\nPara abrirla: escriba %1$s y pulse =.</string>
+    <string name="disguise_saved">Modo discreción activado</string>
+    <string name="disguise_removed">La aplicación vuelve a ser visible con normalidad</string>
+    <string name="disguise_code_short">El código debe tener de 4 a 8 cifras</string>
 </resources>

@@ -193,4 +193,18 @@
     <string name="a_police_3">Report to IGGN (gendarmerie)</string>
     <string name="a_police_4">File a complaint</string>
     <string name="a_police_5">Call 116 006 (victim support)</string>
+    <string name="calc_label">Calculator</string>
+    <string name="disguise_button">🔒  Privacy and safety</string>
+    <string name="disguise_title">Privacy and safety</string>
+    <string name="disguise_intro">If someone is checking your phone, the mere presence of this app can put you in danger.\n\nDisguise mode turns it into a calculator: the icon, the name and the opening screen become those of a real calculator, which works normally.\n\nTo get back to the app, open the calculator, type your code, then press the = key.\n\nScreenshots are already blocked and the content does not appear in recent apps.</string>
+    <string name="disguise_warn_title">WHAT THIS MODE DOES NOT HIDE</string>
+    <string name="disguise_warn">Be careful: the disguise is not complete. The app remains visible in the phone settings, under installed apps, in battery and storage usage, and in the app list of your Google account.\n\nAlso think about your browsing history, your downloads and your emails.\n\nIf you are in danger, 3919 remains the safest route: free, anonymous, and invisible on phone bills.</string>
+    <string name="disguise_code_label">Choose a code, 4 to 8 digits</string>
+    <string name="disguise_code_hint">For example 2504</string>
+    <string name="disguise_enable">Turn into a calculator</string>
+    <string name="disguise_disable">Return to the normal app</string>
+    <string name="disguise_active">Disguise mode is on.\n\nOn your home screen, the app is now called Calculator.\n\nTo open it: type %1$s then press =.</string>
+    <string name="disguise_saved">Disguise mode is on</string>
+    <string name="disguise_removed">The app is visible normally again</string>
+    <string name="disguise_code_short">The code must be 4 to 8 digits</string>
 </resources>

@@ -16,6 +16,7 @@ class DetailActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Disguise.protect(this)
         setContentView(R.layout.activity_detail)
 
         val id = intent.getStringExtra("category_id") ?: return finish()

@@ -194,4 +194,18 @@
     <string name="a_police_3">Signalement IGGN (gendarmerie)</string>
     <string name="a_police_4">Déposer plainte</string>
     <string name="a_police_5">Appeler le 116 006 (aide aux victimes)</string>
+    <string name="calc_label">Calculatrice</string>
+    <string name="disguise_button">🔒  Discrétion et sécurité</string>
+    <string name="disguise_title">Discrétion et sécurité</string>
+    <string name="disguise_intro">Si quelqu\'un surveille votre téléphone, la simple présence de cette application peut vous mettre en danger.\n\nLe mode discrétion la transforme en calculatrice : l\'icône, le nom et l\'écran d\'ouverture deviennent ceux d\'une vraie calculatrice, qui fonctionne normalement.\n\nPour revenir à l\'application, ouvrez la calculatrice, tapez votre code, puis appuyez sur la touche =.\n\nLes captures d\'écran sont déjà bloquées et le contenu n\'apparaît pas dans les applications récentes.</string>
+    <string name="disguise_warn_title">CE QUE CE MODE NE CACHE PAS</string>
+    <string name="disguise_warn">Soyez prudent : le déguisement n\'est pas total. L\'application reste visible dans les réglages du téléphone, à la rubrique des applications installées, dans l\'utilisation de la batterie et du stockage, et dans la liste des applications de votre compte Google.\n\nPensez aussi à votre historique de navigation, à vos téléchargements et à vos e-mails.\n\nSi vous êtes en danger, le 3919 reste le moyen le plus sûr : gratuit, anonyme, et invisible sur les factures.</string>
+    <string name="disguise_code_label">Choisissez un code, de 4 à 8 chiffres</string>
+    <string name="disguise_code_hint">Par exemple 2504</string>
+    <string name="disguise_enable">Transformer en calculatrice</string>
+    <string name="disguise_disable">Revenir à l\'application normale</string>
+    <string name="disguise_active">Mode discrétion activé.\n\nSur l\'écran d\'accueil, l\'application s\'appelle maintenant Calculatrice.\n\nPour l\'ouvrir : tapez %1$s puis appuyez sur =.</string>
+    <string name="disguise_saved">Mode discrétion activé</string>
+    <string name="disguise_removed">L\'application est de nouveau visible normalement</string>
+    <string name="disguise_code_short">Le code doit contenir de 4 à 8 chiffres</string>
 </resources>

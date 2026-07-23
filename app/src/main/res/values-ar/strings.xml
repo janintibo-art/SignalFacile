@@ -193,4 +193,18 @@
     <string name="a_police_3">بلاغ إلى IGGN (الدرك)</string>
     <string name="a_police_4">تقديم شكوى</string>
     <string name="a_police_5">الاتصال بـ 116 006 (مساعدة الضحايا)</string>
+    <string name="calc_label">آلة حاسبة</string>
+    <string name="disguise_button">🔒  التكتّم والأمان</string>
+    <string name="disguise_title">التكتّم والأمان</string>
+    <string name="disguise_intro">إذا كان أحدهم يراقب هاتفك، فمجرد وجود هذا التطبيق قد يعرّضك للخطر.\n\nيحوّله وضع التكتّم إلى آلة حاسبة: الأيقونة والاسم وشاشة الفتح تصبح كلها آلة حاسبة حقيقية تعمل بشكل عادي.\n\nللعودة إلى التطبيق: افتح الآلة الحاسبة، أدخل رمزك، ثم اضغط على زر =.\n\nلقطات الشاشة محجوبة أصلًا، والمحتوى لا يظهر في التطبيقات الأخيرة.</string>
+    <string name="disguise_warn_title">ما لا يخفيه هذا الوضع</string>
+    <string name="disguise_warn">انتبه: التمويه ليس كاملًا. يبقى التطبيق ظاهرًا في إعدادات الهاتف ضمن التطبيقات المثبّتة، وفي استهلاك البطارية والتخزين، وفي قائمة تطبيقات حسابك على Google.\n\nفكّر أيضًا في سجل تصفحك وفي ملفاتك المحمَّلة وفي بريدك الإلكتروني.\n\nإذا كنت في خطر، يبقى الرقم 3919 هو الأكثر أمانًا: مجاني ومجهول الهوية ولا يظهر في الفواتير.</string>
+    <string name="disguise_code_label">اختر رمزًا من ٤ إلى ٨ أرقام</string>
+    <string name="disguise_code_hint">مثلًا 2504</string>
+    <string name="disguise_enable">التحويل إلى آلة حاسبة</string>
+    <string name="disguise_disable">العودة إلى التطبيق العادي</string>
+    <string name="disguise_active">تم تفعيل وضع التكتّم.\n\nصار اسم التطبيق على الشاشة الرئيسية «آلة حاسبة».\n\nلفتحه: أدخل %1$s ثم اضغط =.</string>
+    <string name="disguise_saved">تم تفعيل وضع التكتّم</string>
+    <string name="disguise_removed">عاد التطبيق ظاهرًا بشكل عادي</string>
+    <string name="disguise_code_short">يجب أن يتكوّن الرمز من ٤ إلى ٨ أرقام</string>
 </resources>

@@ -10,6 +10,8 @@ Une section « Et après ? » explique ce qui se passe une fois le signalement f
 
 Un formulaire guidé permet de préparer un dossier complet : une explication avec ses propres mots, des photos comme preuve, puis l'envoi par e-mail à soi-même ou à un proche de confiance, ou une simple copie du dossier à coller ailleurs. Le texte en cours est conservé automatiquement.
 
+Un mode discrétion transforme l'application en calculatrice réellement fonctionnelle : l'icône, le nom et l'écran d'ouverture changent, et un code saisi sur la calculatrice rouvre l'application. Les captures d'écran sont bloquées et le contenu n'apparaît pas dans les applications récentes. L'application indique clairement les limites de ce déguisement.
+
 Sur les sujets sensibles, un bouton ferme l'application immédiatement, et un bouton « Effacer mes données » supprime à tout moment l'adresse enregistrée et les brouillons.
 
 Signal Facile n'est pas un service officiel de l'État : l'application oriente vers les services publics compétents. Elle ne collecte aucune donnée, ne contient aucune publicité, ne demande aucun compte et fonctionne sans aucune autorisation Android.
