@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Signal Facile</string>
+    <string name="main_header">Que voulez-vous signaler ?</string>
+    <string name="main_subheader">Appuyez sur la situation qui vous concerne.\nNous vous guidons vers le bon service officiel.</string>
+    <string name="back">← Retour</string>
+</resources>
