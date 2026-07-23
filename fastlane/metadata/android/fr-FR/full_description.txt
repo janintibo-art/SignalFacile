@@ -2,9 +2,9 @@ Signal Facile aide les personnes peu à l'aise avec le numérique à signaler ce
 
 L'application est disponible en français, anglais, arabe et espagnol, et se change en un appui depuis l'accueil.
 
-Elle couvre dix-huit situations, classées en quatre groupes : le danger (violences conjugales, maltraitance d'une personne âgée ou handicapée, harcèlement, enfant en danger), les arnaques (SMS et e-mails frauduleux, appels indésirables, escroqueries, paiements frauduleux, usurpation d'identité, virus et rançongiciels), et la vie à la rue (hébergement d'urgence, lieux gratuits pour manger et se laver, adresse administrative, accès aux soins sans argent), et les autres démarches (contenus illégaux, litiges avec une entreprise, aide aux victimes).
+Elle couvre vingt situations, classées en cinq groupes : le danger (violences conjugales, maltraitance d'une personne âgée ou handicapée, harcèlement, enfant en danger), les arnaques (SMS et e-mails frauduleux, appels indésirables, escroqueries, paiements frauduleux, usurpation d'identité, virus et rançongiciels), et les discriminations et atteintes aux droits (racisme et propos haineux, comportement d'un policier ou d'un gendarme), la vie à la rue (hébergement d'urgence, lieux gratuits pour manger et se laver, adresse administrative, accès aux soins sans argent), et les autres démarches (contenus illégaux, litiges avec une entreprise, aide aux victimes).
 
-Pour chaque situation, l'application explique en gros caractères et en mots simples ce qu'il faut faire, affiche les numéros utiles en clair pour qu'ils restent lisibles sans connexion internet, puis propose de gros boutons menant au service officiel concerné : 115, 33 700, Soliguide, Signal Spam, PHAROS, SignalConso, Bloctel, Perceval, 17Cyber, 3919, 3018, 3977, 119, 116 006 ou le dépôt de plainte en ligne.
+Pour chaque situation, l'application explique en gros caractères et en mots simples ce qu'il faut faire, affiche les numéros utiles en clair pour qu'ils restent lisibles sans connexion internet, puis propose de gros boutons menant au service officiel concerné : 115, 33 700, 3928, Soliguide, Signal Spam, le Défenseur des droits, l'IGPN, l'IGGN, PHAROS, SignalConso, Bloctel, Perceval, 17Cyber, 3919, 3018, 3977, 119, 116 006 ou le dépôt de plainte en ligne.
 
 Une section « Et après ? » explique ce qui se passe une fois le signalement fait.
 

@@ -173,4 +173,24 @@
     <string name="c_victimes_a">You can be put in touch with an organisation near you, which supports you free of charge over time, including filling in forms and understanding official letters.</string>
     <string name="a_victimes_1">Call 116 006 (free)</string>
     <string name="a_victimes_2">Learn more (France Victimes)</string>
+    <string name="group_droits">Discrimination and abuse of authority</string>
+    <string name="c_racisme_t">Racism, discrimination or hate speech</string>
+    <string name="c_racisme_s">At school, at work, at a counter, in the street, online.</string>
+    <string name="c_racisme_e">Have you been refused housing, a job, a service or entry somewhere because of your origin, your skin colour, your name or your religion? Are you facing insults or hate speech?\n\nThat is discrimination, and French law forbids it.\n\n1. Write down straight away the date, the place, the exact words used and the names of any witnesses. Memory fades quickly, writing stays.\n2. Keep the evidence: messages, adverts, screenshots, refusal letters.\n3. Call 3928. These are lawyers working for the Défenseur des droits, an independent authority. It is free and confidential, Monday to Friday.\n4. Hate speech published online should also be reported on PHAROS.\n\nWorth knowing: a racist motive is an aggravating circumstance. Say so clearly when you file a complaint, it increases the sentence the offender faces.</string>
+    <string name="c_racisme_n">3928  discrimination, lawyers, Monday to Friday\n17  immediate danger\n116 006  victim support</string>
+    <string name="c_racisme_a">The Défenseur des droits can investigate, demand explanations from the employer, the landlord or the administration, run a discrimination test and recommend compensation. It can also support your case in court. The process is free and commits you to nothing. Charities can also help you and join the proceedings.</string>
+    <string name="a_racisme_1">Call 3928 (lawyers, free)</string>
+    <string name="a_racisme_2">Report online (antidiscriminations.fr)</string>
+    <string name="a_racisme_3">Report hate content (PHAROS)</string>
+    <string name="a_racisme_4">File a complaint online</string>
+    <string name="c_police_t">Conduct of a police officer or gendarme</string>
+    <string name="c_police_s">Violence, insults, refusal to take a complaint, abusive stop.</string>
+    <string name="c_police_e">You do not have to go back to the station involved. Several routes exist, one of them completely independent of the police.\n\nFirst, protect the evidence:\n1. Have any injuries examined by a doctor within the following days, even if they seem minor. The medical certificate is the most important document in the file.\n2. Photograph the injuries, note the date, time, place, number of officers and the RIO number, the seven digits worn on the uniform, if you were able to see it.\n3. Note the contact details of witnesses and save any videos.\n\nThen, three possible steps, which can be combined:\n\n• The Défenseur des droits: an independent authority, neither police nor government, responsible for enforcing professional ethics in security. Free, including by post with no stamp needed.\n\n• IGPN for the national police, IGGN for the gendarmerie: an internal administrative report. Useful, but it is not a complaint.\n\n• A criminal complaint: you can send it by letter directly to the public prosecutor, without setting foot in a police station. You can also file it at any other station or gendarmerie: the law requires them to accept it, even when the case involves a colleague.</string>
+    <string name="c_police_n">116 006  victim support, free\n15  medical emergency\n\nFree post, no stamp needed:\nDéfenseur des droits\nLibre réponse 71120\n75342 Paris cedex 07</string>
+    <string name="c_police_a">The Défenseur des droits examines the file, can demand explanations and issue a public decision. An IGPN or IGGN report feeds an administrative inquiry but does not replace a complaint. If your complaint is dropped, or if the prosecutor has not answered after three months, you can go directly to an investigating judge. A victim support organisation, reached on 116 006, or a lawyer can guide you free of charge.</string>
+    <string name="a_police_1">Contact the Défenseur des droits</string>
+    <string name="a_police_2">Report to IGPN (national police)</string>
+    <string name="a_police_3">Report to IGGN (gendarmerie)</string>
+    <string name="a_police_4">File a complaint</string>
+    <string name="a_police_5">Call 116 006 (victim support)</string>
 </resources>

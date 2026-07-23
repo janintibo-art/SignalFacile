@@ -173,4 +173,24 @@
     <string name="c_victimes_a">Pueden ponerle en contacto con una asociación cerca de usted, que le acompaña gratis en el tiempo, incluso para rellenar papeles y entender las cartas.</string>
     <string name="a_victimes_1">Llamar al 116 006 (gratuito)</string>
     <string name="a_victimes_2">Más información (France Victimes)</string>
+    <string name="group_droits">Discriminación y abuso de autoridad</string>
+    <string name="c_racisme_t">Racismo, discriminación o discurso de odio</string>
+    <string name="c_racisme_s">En la escuela, en el trabajo, en una ventanilla, en la calle, en internet.</string>
+    <string name="c_racisme_e">¿Le han negado una vivienda, un empleo, un servicio o la entrada a un sitio por su origen, su color de piel, su apellido o su religión? ¿Sufre insultos o discurso de odio?\n\nEso es discriminación, y la ley francesa lo prohíbe.\n\n1. Anote enseguida la fecha, el lugar, las palabras exactas empleadas y el nombre de los testigos. La memoria se borra rápido, lo escrito permanece.\n2. Guarde las pruebas: mensajes, anuncios, capturas de pantalla, cartas de rechazo.\n3. Llame al 3928. Son juristas del Défenseur des droits, una autoridad independiente. Es gratuito y confidencial, de lunes a viernes.\n4. El discurso de odio publicado en internet se denuncia además en PHAROS.\n\nImportante: el carácter racista de los hechos es una circunstancia agravante. Dígalo claramente al denunciar, aumenta la pena que arriesga el autor.</string>
+    <string name="c_racisme_n">3928  discriminación, juristas, de lunes a viernes\n17  peligro inmediato\n116 006  ayuda a las víctimas</string>
+    <string name="c_racisme_a">El Défenseur des droits puede investigar, pedir explicaciones al empleador, al propietario o a la administración, realizar una prueba de discriminación y recomendar una reparación. También puede apoyar su caso ante un tribunal. El trámite es gratuito y no le compromete a nada. Hay asociaciones que también pueden acompañarle y sumarse al procedimiento.</string>
+    <string name="a_racisme_1">Llamar al 3928 (juristas, gratis)</string>
+    <string name="a_racisme_2">Denunciar en línea (antidiscriminations.fr)</string>
+    <string name="a_racisme_3">Denunciar contenido de odio (PHAROS)</string>
+    <string name="a_racisme_4">Denunciar por internet</string>
+    <string name="c_police_t">Conducta de un policía o un gendarme</string>
+    <string name="c_police_s">Violencia, insultos, negativa a tomar denuncia, control abusivo.</string>
+    <string name="c_police_e">No está obligado a volver a la comisaría implicada. Existen varias vías, una de ellas totalmente independiente de la policía.\n\nPrimero, proteja las pruebas:\n1. Haga que un médico examine sus lesiones en los días siguientes, aunque parezcan leves. El certificado médico es la pieza más importante del expediente.\n2. Fotografíe las lesiones, anote la fecha, la hora, el lugar, el número de agentes y el número RIO, las siete cifras que llevan en el uniforme, si pudo verlo.\n3. Anote los datos de los testigos y guarde los vídeos.\n\nDespués, tres trámites posibles, que puede combinar:\n\n• El Défenseur des droits: autoridad independiente, ni policía ni gobierno, encargada de hacer respetar la deontología de la seguridad. Gratuito, incluso por correo sin sello.\n\n• La IGPN para la policía nacional, la IGGN para la gendarmería: es una denuncia administrativa interna. Útil, pero no es una denuncia penal.\n\n• La denuncia penal: puede enviarla por carta directamente al fiscal de la República, sin pisar una comisaría. También puede presentarla en cualquier otra comisaría o cuartel: la ley les obliga a recibirla, aunque los hechos impliquen a un compañero.</string>
+    <string name="c_police_n">116 006  ayuda a las víctimas, gratuito\n15  urgencia médica\n\nCorreo gratuito, sin sello:\nDéfenseur des droits\nLibre réponse 71120\n75342 Paris cedex 07</string>
+    <string name="c_police_a">El Défenseur des droits instruye el expediente, puede pedir explicaciones y dictar una decisión pública. La denuncia a la IGPN o la IGGN alimenta una investigación administrativa pero no sustituye a la denuncia penal. Si su denuncia se archiva, o si el fiscal no responde en tres meses, puede acudir directamente a un juez de instrucción. Una asociación de ayuda a las víctimas, en el 116 006, o un abogado puede acompañarle gratuitamente.</string>
+    <string name="a_police_1">Acudir al Défenseur des droits</string>
+    <string name="a_police_2">Denuncia a la IGPN (policía nacional)</string>
+    <string name="a_police_3">Denuncia a la IGGN (gendarmería)</string>
+    <string name="a_police_4">Presentar denuncia</string>
+    <string name="a_police_5">Llamar al 116 006 (ayuda a víctimas)</string>
 </resources>

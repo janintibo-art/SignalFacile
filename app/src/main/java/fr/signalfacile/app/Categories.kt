@@ -35,6 +35,8 @@ object Categories {
     private const val URL_SOLIGUIDE = "https://soliguide.fr"
     private const val URL_PLAINTE = "https://www.masecurite.interieur.gouv.fr"
     private const val URL_17CYBER = "https://17cyber.gouv.fr"
+    private const val URL_PHAROS = "https://www.internet-signalement.gouv.fr"
+    private const val URL_DDD = "https://www.defenseurdesdroits.fr"
 
     val list = listOf(
 
@@ -57,6 +59,21 @@ object Categories {
         Category("enfance", "group_danger", "🧒", actions = listOf(
             Action(ActionType.TEL, "119"),
             Action(ActionType.TEL, "17")
+        )),
+
+        // ---------- DROITS ----------
+        Category("racisme", "group_droits", "✊", actions = listOf(
+            Action(ActionType.TEL, "3928"),
+            Action(ActionType.URL, "https://www.antidiscriminations.fr"),
+            Action(ActionType.URL, URL_PHAROS),
+            Action(ActionType.URL, URL_PLAINTE)
+        )),
+        Category("police", "group_droits", "⚖️", actions = listOf(
+            Action(ActionType.URL, URL_DDD),
+            Action(ActionType.URL, "https://signalement-igpn.fsi.interieur.gouv.fr/signalement/"),
+            Action(ActionType.URL, "https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/plateforme-administrative-signalement-inspection-generale-gendarmerie-nationale-iggn"),
+            Action(ActionType.URL, URL_PLAINTE),
+            Action(ActionType.TEL, "116006")
         )),
 
         // ---------- À LA RUE ----------
@@ -110,7 +127,7 @@ object Categories {
 
         // ---------- AUTRES ----------
         Category("site", "group_autre", "🌐", actions = listOf(
-            Action(ActionType.URL, "https://www.internet-signalement.gouv.fr")
+            Action(ActionType.URL, URL_PHAROS)
         )),
         Category("conso", "group_autre", "🛒", actions = listOf(
             Action(ActionType.URL, "https://signal.conso.gouv.fr")
@@ -121,7 +138,7 @@ object Categories {
         ))
     )
 
-    val groups = listOf("group_danger", "group_rue", "group_fraude", "group_autre")
+    val groups = listOf("group_danger", "group_droits", "group_rue", "group_fraude", "group_autre")
 
     fun byId(id: String): Category = list.first { it.id == id }
 }
